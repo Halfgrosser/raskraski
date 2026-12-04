@@ -1,7 +1,7 @@
 window.__RASKRASKI_DATA__ = {
   "source": "https://podster.fm/rss.xml?pid=26502",
   "title": "Раскрашенные Раскраски",
-  "updatedAt": "2026-11-11",
+  "updatedAt": "2026-12-04",
   "episodes": [
     {
       "id": "http://warningcolored.podster.fm/1",
@@ -6844,6 +6844,19 @@ window.__RASKRASKI_DATA__ = {
       "description": "The Demon #1 · Jonah Hex and the Shadow of Death #1 · Legion of Super-Heroes #2 · Teen Titans #2 · The Doom Patrol #2 · Absolute Cassandra Cain: The Shadow's Hand · Absolute Wonder Woman #24 · Absolute Batman #24 · Batman Day 2026: Batman of Two Worlds · Batman #14 · Batman: Bad Seeds · Midnight Spider-Man #1 · Midnight X-Men #1 · Midnight Fantastic Four #1 · Wolverine: Paradise #1 · Doom All-On-One · Alien vs. X-Men #1 · The Muppets Take the Marvel Universe · Spider-Man: Long Way Home #3 · Punisher vs. Spider-Man #3 · Queen in Black · Venom #1 · Avengers: Armageddon #4 · The Amazing Spider-Man #1000-1001 · Exquisite Corpses: Fox Mask Killer #1 · The Big Shakedown #1 · Crimes Against Nature #1 · Sabrina the Teenage Witch #1 · You'll Never Leave This Place Alive #1 · Beneath the Trees Where Nobody Sees: Halloween Special · Corpse Knight",
       "source": "podster-rss",
       "link": "https://warningcolored.podster.fm/e/514221/rr-na-pulse-241026"
+    },
+    {
+      "id": "a3371fbe-4dfc-4e19-b8ba-f6acbf3794a0",
+      "podcast": "РР+",
+      "number": 346,
+      "publication": "2026-11-13",
+      "title": "РР+ #40: Tokyo These Days",
+      "topics": [
+        "Tokyo These Days"
+      ],
+      "description": "Tokyo These Days",
+      "source": "podster-rss",
+      "link": "https://warningcolored.podster.fm/e/543558/rr-40-tokyo-these-days"
     }
   ]
 };
