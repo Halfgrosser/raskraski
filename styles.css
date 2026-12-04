@@ -541,18 +541,34 @@ select {
     font-size: clamp(1.7rem, 9vw, 3rem);
   }
 
-  .chart-row {
-    grid-template-columns: 38px minmax(260px, 1fr);
-    gap: 8px;
+  .chart {
+    margin: 0;
+    padding: 10px 0 6px;
+    overflow-x: visible;
   }
 
+  .chart-row {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 6px;
+  }
+
+  .chart-year {
+    line-height: 1;
+  }
+
+  /* Год раскладывается в 4 ряда по 13 недель (кварталы) — без горизонтальной прокрутки */
   .weeks {
-    gap: 1px;
+    grid-template-columns: repeat(13, minmax(0, 1fr));
+    gap: 3px;
   }
 
   .week {
-    min-width: 3px;
-    height: 12px;
+    min-width: 0;
+    height: 22px;
+  }
+
+  .week.is-multi::after {
+    font-size: 10px;
   }
 }
 
